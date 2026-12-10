@@ -1,20 +1,20 @@
 {
-  "name": "vasprunrs",
-  "package": "vasprunrs",
-  "version": "1.0.0",
-  "title": "مكتبة vasprunrs للغة APL",
-  "description": "مكتبة vasprunrs للغة APL. كلمات عربية للغة APL تلف حزمة vasprunrs.",
-  "entry": "vasprunrs_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "vasprunrs"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "vasprunrs"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-vasprunrs"
+ "name": "vasprunrs",
+ "package": "vasprunrs",
+ "version": "1.0.0",
+ "title": "مكتبة vasprunrs للغة APL",
+ "description": "تحليل ملفات VASP بسرعة بأسماء عربية: الطاقة والبنية.",
+ "entry": "vasprunrs_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "vasprunrs"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "vasprunrs"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-vasprunrs"
 }
